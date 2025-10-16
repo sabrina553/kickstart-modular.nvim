@@ -17,6 +17,7 @@ return {
     filesystem = {
       window = {
         mappings = {
+          width = 20,
           ['\\'] = 'close_window',
         },
       },
